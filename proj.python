@@ -1,0 +1,8 @@
+print("Hello World")
+
+# this  is my first code for github
+# mitali
+pa =5
+b =89
+c =pa+b
+print(c)
